@@ -1,0 +1,11 @@
+{
+  "id": 124,
+  "url": "https://api.github.com/repos/example-owner/example-bridge/issues/comments/124",
+  "issue_url": "https://api.github.com/repos/example-owner/example-bridge/issues/7",
+  "user": {
+    "id": 42
+  },
+  "created_at": "2026-01-01T00:00:00Z",
+  "updated_at": "2026-01-01T00:00:00Z",
+  "body": "OPEN_BRIDGE_TASK_V1_BEGIN\n{\"version\":1,\"id\":\"sales-demo-001\",\"kind\":\"sales_summary\",\"payload\":{\"currency\":\"BRL\",\"rows\":[{\"product\":\"product-a\",\"units\":120,\"unit_price_minor\":4900},{\"product\":\"product-b\",\"units\":80,\"unit_price_minor\":8900},{\"product\":\"product-c\",\"units\":50,\"unit_price_minor\":12900}]}}\nOPEN_BRIDGE_TASK_V1_END"
+}

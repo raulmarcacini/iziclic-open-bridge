@@ -1,0 +1,17 @@
+# Privacy and data protection
+Version 0.2.0-dev | 2026-12-15 | Community development edition; not a certification of LGPD compliance.
+
+## What the software actually does
+The offline demos use synthetic data and temporary local SQLite databases. The core has no telemetry, analytics, automatic upload, hosted account or model call. A normal operator-selected database retains approved task payloads, hashes, execution states, attempt counts and receipts until the operator removes them; there is no automatic expiry or encryption at rest. Terminal output may be retained by the operator's shell or other software.
+
+The optional public GitHub reader retrieves a single comment by explicit repository, issue, comment and expected author identifiers using HTTPS GET without an authorization token. GitHub can receive connection metadata and request path. The API response may include personal information; the code uses the numeric author ID, timestamps, comment body and identifiers to validate the source. The preview displays source metadata and the task. It does not automatically persist the author ID or approve execution. Public information is not exempt from data protection duties. The reader is tested offline; live use has not yet been homologated.
+
+## Data minimization
+Use only synthetic data in this development version. Do not provide customer names, contacts, credentials, sensitive data, children's data, personal records or confidential business information. Use opaque product labels and aggregate figures. Schema validation is not anonymization or DLP; identifiers and numeric values can still reveal personal data. Never post sensitive material in public comments.
+
+## Responsibility and rights
+The party determining purpose and means of personal data processing is responsible for the applicable controller duties; processor roles depend on the actual relationship. The project maintainer does not automatically become controller of every local installation. Iziclic is the project maintainer. When contacting us, your account identifier, contact details and message may be processed as necessary to respond, investigate security or maintain the project. Please provide only necessary information. Public GitHub interactions are visible under GitHub's policies. Retain correspondence only as necessary for these purposes and applicable legal obligations. GitHub and any future model provider have their own terms and privacy policies. Establish lawful basis, purpose, retention, access controls, rights handling and international transfer safeguards before processing real personal data. No live model integration is included.
+
+For this prototype, keep local state in an access-controlled folder and avoid shared accounts; local SQLite is not encrypted or a tamper-proof audit log. Remove synthetic state when no longer needed using authorized local procedures, including any retained copies or backups. Do not erase evidence subject to a legal hold. No automatic deletion or rights request workflow is implemented. For privacy questions or to exercise applicable data subject rights, contact contato@iziclic.com.br. Do not post personal data in public issues. The maintainer will assess requests under applicable law; this notice does not replace an assessment before processing real customer data.
+
+Brazil: LGPD (Law 13,709/2018), arts. 5–7, 11, 15–18, 33–39, 46–48; ANPD Resolution 19/2024 on international transfers. See COMPLIANCE.md.

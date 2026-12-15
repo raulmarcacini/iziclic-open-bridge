@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "sales-demo-001",
+  "kind": "sales_summary",
+  "payload": {
+    "currency": "BRL",
+    "rows": [
+      {
+        "product": "product-a",
+        "units": 120,
+        "unit_price_minor": 4900
+      },
+      {
+        "product": "product-b",
+        "units": 80,
+        "unit_price_minor": 8900
+      },
+      {
+        "product": "product-c",
+        "units": 50,
+        "unit_price_minor": 12900
+      }
+    ]
+  }
+}
